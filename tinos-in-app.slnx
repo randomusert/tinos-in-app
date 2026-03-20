@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="tinos-in-app.console.windows/tinos-in-app.console.windows.csproj" />
+  <Project Path="tinos-in-app.core.windows/tinos-in-app.core.windows.csproj" />
+</Solution>
